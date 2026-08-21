@@ -1,0 +1,68 @@
+# =========================
+# ENVIRONMENT / SECRETS
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# PYTHON
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+.venv/
+venv/
+env/
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# =========================
+# PHP / COMPOSER
+# =========================
+/vendor/
+
+# =========================
+# UPLOADED FILES
+# =========================
+/uploads/*
+!/uploads/.gitkeep
+
+# =========================
+# GENERATED FILES
+# =========================
+/generated/*
+!/generated/.gitkeep
+
+# =========================
+# LOGS
+# =========================
+*.log
+logs/
+
+# =========================
+# OS FILES
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# IDE
+# =========================
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+
+# =========================
+# TEMPORARY FILES
+# =========================
+*.tmp
+*.temp
+*.bak
