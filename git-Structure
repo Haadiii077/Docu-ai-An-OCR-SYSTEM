@@ -1,0 +1,47 @@
+DocuAI/
+│
+├── README.md
+├── .gitignore
+├── .env.example
+├── requirements.txt
+├── composer.json
+├── composer.lock
+│
+├── database/
+│   └── docuai.sql
+│
+├── config/
+│   └── database.php
+│
+├── assets/
+│   ├── css/
+│   ├── js/
+│   └── images/
+│
+├── admin/
+│   ├── dashboard.php
+│   ├── users.php
+│   ├── ocr_records.php
+│   ├── ...
+│   └── inc/
+│
+├── user/
+│   ├── dashboard.php
+│   ├── upload.php
+│   ├── files.php
+│   ├── ocr/
+│   ├── ...
+│   └── ...
+│
+├── python_ocr/
+│   ├── app.py
+│   ├── requirements.txt
+│   └── ...
+│
+├── uploads/
+│   └── .gitkeep
+│
+├── generated/
+│   └── .gitkeep
+│
+└── vendor/
